@@ -64,14 +64,14 @@ footer{padding:30px 20px 40px;text-align:center;color:var(--muted);font-size:.95
 .float{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:5;box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .sr{position:absolute;left:-9999px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-a.card{display:block;color:inherit;text-decoration:none}a.card:hover{border-color:var(--accent)}</style>
+a.card{display:block;color:inherit;text-decoration:none}a.card:hover{border-color:var(--accent)}@media(max-width:640px){header.top{flex-direction:column;align-items:flex-start}nav{flex-wrap:nowrap;overflow-x:auto;width:100%;white-space:nowrap;padding-bottom:6px;gap:18px}}</style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#17233b">
 </head>
 <body>
 <div id="lbar" class="np" style="padding:6px 12px;font:600 .9rem system-ui,sans-serif;background:var(--surface,#fff);color:var(--ink,#17233b);border-bottom:1px solid var(--line,#d9dccf);display:flex;gap:8px;align-items:center;flex-wrap:wrap"><label for="lang">Language</label><select id="lang" style="max-width:55%;font:inherit;padding:4px"></select><a id="sh" target="_blank" rel="noopener" style="margin-left:auto;color:var(--accent,#2457d6)">Share on WhatsApp</a></div>
 <header class="top">
   <div class="brand"><svg class="logo" viewBox="0 0 48 48" width="46" height="46" role="img" aria-label="Mentor Number 1 logo"><path d="M24 3 L42 9 V23 C42 34 34 42 24 45 C14 42 6 34 6 23 V9 Z" fill="var(--ink)"/><path d="M12 17 C16 15 20 15.5 24 18 C28 15.5 32 15 36 17 V32 C32 30 28 30.5 24 33 C20 30.5 16 30 12 32 Z" fill="var(--bg)"/><path d="M24 18 V33" stroke="var(--ink)" stroke-width="1.6"/><circle cx="24" cy="10.5" r="2.4" fill="var(--hi)"/></svg><span>Mentor Number 1<small>Free guidance for Class 6–12, JEE and NEET</small></span></div>
-  <nav aria-label="Main"><a href="#planner">Backlog planner</a><a href="#classes">Classes</a><a href="#guides">Guides</a><a href="#problems">Problems</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Main"><a href="#planner">Backlog planner</a><a href="#classes">Classes</a><a href="#guides">Guides</a><a href="resources.html">Resources</a><a href="#problems">Problems</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </header>
 
 <main class="wrap">
